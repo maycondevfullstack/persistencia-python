@@ -1,0 +1,4 @@
+Primeira linha escrita pelo Python
+Segunda linha adicionada na lista
+Terceira linha de teste
+Persistência de dados com Python

@@ -1,0 +1,4 @@
+Python é uma linguagem poderosa.
+Persistência de dados é importante.
+Bubble Sort e Selection Sort são algoritmos.
+Aprender Python ajuda muito.
